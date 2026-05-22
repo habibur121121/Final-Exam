@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+<script src="script.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold fs-2" href="index.html">
+        NEWS20
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="category.html">Category</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="author.html">Author</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="login.html">Reporter Login</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- CONTENT SECTION -->
+  <div class="container py-5">
+    <!-- LEFT SIDE BREADCRUMB -->
+    <nav aria-label="breadcrumb" class="mb-4">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item">
+          <a href="index.html" class="text-decoration-none">Home</a>
+        </li>
+        <li class="breadcrumb-item active" aria-current="page">
+          Contact Us
+        </li>
+      </ol>
+    </nav>
+    <div class="row g-5">
+      <!-- CONTACT INFO -->
+      <div class="col-lg-5">
+        <h2 class="fw-bold mb-4">Contact Information</h2>
+        <div class="card border-0 shadow-sm p-4 mb-3">
+          <p class="mb-2"><strong>Email:</strong> news20@gmail.com</p>
+          <p class="mb-2"><strong>Phone:</strong> +8801795936948</p>
+          <p class="mb-0"><strong>Address:</strong> Rajshahi, Bangladesh</p>
+        </div>
+      </div>
+      <!-- CONTACT FORM -->
+      <div class="col-lg-7">
+        <div class="card border-0 shadow-sm p-4">
+          <h2 class="fw-bold mb-4">Send Message</h2>
+          <form onsubmit="Popup(); return false;">
+            <input type="text" class="form-control mb-3" placeholder="Your Name">
+            <input type="email" class="form-control mb-3" placeholder="Your Email">
+            <input type="text" class="form-control mb-3" placeholder="Mobile Number">
+            <textarea class="form-control mb-3" rows="5" placeholder="Message"></textarea>
+            <button type="submit" class="btn btn-success w-100 fw-semibold">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <!-- GOOGLE MAP (RAJSHAHI TTC) -->
+    <div class="mt-5">
+      <div class="card border-0 shadow-sm overflow-hidden">
+        <iframe
+          src="https://www.google.com/maps?q=Rajshahi%20Technical%20Training%20Centre%20(Rajshahi%20TTC)&output=embed"
+          width="100%" height="400" style="border:0;" loading="lazy" allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </div>
+
+    <!-- BIG FOOTER -->
+  <section class="big-footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <h4>About News20</h4>
+          <p>
+            Professional online news20 website.
+          </p>
+        </div>
+        <div class="col-md-4">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h4>Contact</h4>
+          <p>Email: news20@gmail.com</p>
+          <p>Phone: +8801795936948</p>
+        </div>
+      </div>
+    </div>
+  </section>
+    <!-- FOOTER -->
+  <footer class="footer text-center">
+    <p>© 2026 News20. All Rights Reserved.</p>
+  </footer>
+
+</body>
+
+</html>
